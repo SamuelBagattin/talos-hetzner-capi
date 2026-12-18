@@ -1,6 +1,6 @@
 dependencies:
 - name: docs
   repository: https://suitenumerique.github.io/docs/
-  version: 6.1.1
-digest: sha256:0996c766d0fcc30034e99f662cadd09c149b5d3c1d187f23e1fc696bbbf9bb6e
-generated: "2026-11-24T21:59:26.110894489Z"
+  version: 6.2.0
+digest: sha256:33be39f3262c68bf187265b4fa865489d59750459055334597c265d57beae173
+generated: "2026-12-18T05:47:13.015811218Z"

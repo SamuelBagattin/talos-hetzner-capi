@@ -20,7 +20,7 @@ LOCATION        ?= nbg1
 # renovate: datasource=github-releases depName=kubernetes-sigs/cluster-api
 CAPI_VERSION    ?= v1.15.1
 # renovate: datasource=github-releases depName=syself/cluster-api-provider-hetzner
-CAPH_VERSION    ?= v1.1.15
+CAPH_VERSION    ?= v1.1.16
 # renovate: datasource=github-releases depName=siderolabs/cluster-api-bootstrap-provider-talos
 CABPT_VERSION   ?= v0.7.0
 # renovate: datasource=github-releases depName=siderolabs/cluster-api-control-plane-provider-talos
